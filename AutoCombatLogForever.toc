@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Auto Combat Log Forever
+## Notes: Enables combat logging to disk when you log in or reload.
+## Author: Eldon
+## Version: 1.0.0
+AutoCombatLogForever.lua
