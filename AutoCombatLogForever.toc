@@ -1,3 +1,4 @@
+## Category: Eldon Addons
 ## Interface: 16001
 ## Title: Auto Combat Log Forever
 ## Notes: Enables combat logging to disk when you log in or reload.
